@@ -1,0 +1,19 @@
+# Data files (large, stored elsewhere)
+ror_names.tsv
+ror_names.tsv.gz
+
+# Output files
+ror_annotations.csv
+test_annotations.csv
+
+# Input data (user-specific)
+affiliation_strings.txt
+
+# System files
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
